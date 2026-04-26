@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="signup-page">
+    
+    <div class="auth-container">
+        
+        <form id="login" action="http://127.0.0.1:5000/login" method="post" class="auth-form" style="display: flex; flex-direction: column;">
+            <h2>تسجيل الدخول</h2>
+            
+            <label for="login-email">البريد الإلكتروني:</label>
+            <input type="email" id="login-email" name="email" placeholder="example@gmail.com" required>
+            
+<label>كلمة المرور:</label>
+    <div class="password-wrapper">
+        <input type="password" name="password" id="pass-input" placeholder="كلمة المرور" required>
+        <span class="toggle-eye" onclick="toggleView()">👁️</span>
+    </div>
+
+    <button type="submit" class="btn-primary">دخول</button>            
+            <p style="text-align: center; margin-top: 15px; font-weight: bold;">
+                معندكش حساب؟ <a href="signup.html" style="color: blue; text-decoration: none;">إنشاء حساب جديد</a>
+            </p>
+
+            <a href="index.html" class="back-link">العودة للرئيسية</a>
+        </form>
+
+    </div>
+<script>
+function toggleView() {
+    var x = document.getElementById("pass-input");
+    x.type = (x.type === "password") ? "text" : "password";
+}
+</script>
+</body>
+</html>

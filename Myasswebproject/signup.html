@@ -1,0 +1,44 @@
+ <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب - جمعية جسور</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="signup-page">
+    <div class="auth-container">
+<form id="signup-form" action="http://127.0.0.1:5000/signup" method="POST">
+            <h2 style="text-align: center;">إنشاء حساب جديد</h2>
+            
+            <label>الاسم:</label>
+            <input type="text" name="full_name" class="form-input" placeholder="أدخل اسمك" required>
+
+            <label>البريد الإلكتروني:</label>
+            <input type="email" name="email" class="form-input" placeholder="example@gmail.com" required>
+
+            <label>كلمة المرور:</label>
+            <div class="password-wrapper">
+                <input type="password" name="password" id="signup-pass" class="form-input" placeholder="كلمة المرور" required>
+                <span class="toggle-eye" onclick="toggleSignupView()">👁️</span>
+            </div>
+
+            <label>رقم الهاتف:</label>
+            <input type="text" name="phone" class="form-input" placeholder="0600000000" required>
+
+            <button type="submit" class="btn-primary" style="margin-top: 15px;">إرسال المعلومات</button>
+            
+            <p style="text-align: center; margin-top: 15px; font-weight: bold;">
+           هل لديك حساب؟ <a href="login.html" style="color: blue; text-decoration: none;">سجل دخولك</a>
+            </p>
+        </form>
+
+        <script>
+        function toggleSignupView() {
+            var x = document.getElementById("signup-pass");
+            x.type = (x.type === "password") ? "text" : "password";
+        }
+        </script>    </div>    
+</body>
+</html>

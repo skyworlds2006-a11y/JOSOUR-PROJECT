@@ -1,0 +1,858 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(19, 82, 160, 0.726);
+    font-family: 'Tajawal', sans-serif;
+    min-height: 100vh;
+    direction: rtl;
+}
+
+/* --- Header Section --- */
+.main-header {
+    background-color: rgba(19, 82, 160, 0.726)7; 
+    padding: 15px 40; 
+    box-shadow: none; 
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 800;   
+    color: #333;
+    letter-spacing: -1px;
+    transition: 0.3s ease;
+}
+
+.logo span {
+    color: rgb(0, 0, 0);
+    background-color: rgb(215, 118, 13);
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 25px; 
+}
+
+
+.logo img {
+    width: 90px; 
+    height: auto;
+    transform: scale(2); 
+    transform-origin: right center; 
+    z-index: 100; 
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #333;
+    letter-spacing: -1px;
+    margin: 0; 
+    white-space: nowrap;
+}
+
+.logo span {
+    color: rgb(0, 0, 0);
+    background-color: rgb(215, 118, 13);
+    padding: 2px 12px;
+    border-radius: 8px;
+    margin-right: 5px;
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(216, 123, 0.3);
+}
+
+.logo:hover h1 {
+    transform: translateY(-2px)   
+}
+
+
+.logo h1 {
+    color: #ffffff; 
+    margin: 0;
+}
+
+/* --- ستايل القوائم بشكل مميز --- */
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    color: orange; 
+    text-decoration: none;
+    font-size: 2.1rem;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 25px; 
+    transition: all 0.3s ease; 
+}
+
+/* --- التأثير ملي كتحط السوري (Hover) --- */
+.navbar ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2); 
+    transform: translateY(-2px); 
+}
+
+
+.home-hero {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.btn-more {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* --- News Section --- */
+.news-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.news-card {
+    width: 380px;
+    background-color: rgba(216, 123, 16, 0.779);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.news-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.news-content {
+    padding: 25px;
+}
+
+.news-content h2 {
+    font-size: 1.5rem;
+    color: #000;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.news-content p {
+    font-size: 1rem;
+    color: #1a1a1a;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.btn-read {
+    width: 100%;
+    padding: 12px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-read:hover {
+    background-color: #333;
+}
+
+
+.contact-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    min-height: calc(100vh - 80px); 
+}
+
+.contact-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.contact-card h2 {
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* زر الواتساب الأخضر */
+.whatsapp-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
+
+.whatsapp-link:hover {
+    background-color: #128C7E;
+    transform: translateY(-3px);
+}
+
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25D366; 
+    color: white !important;
+    text-decoration: none; 
+    padding: 12px 30px;
+    border-radius: 8px; 
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+}
+
+.whatsapp-btn:hover {
+    background-color: #128C7E; 
+    transform: translateY(-3px);
+}
+
+
+/* حل مشكلة الهاتف - Mobile Layout Fix */
+/* إعدادات خاصة للهواتف فقط */
+/* إخفاء زر القائمة فـ الحاسوب */
+.menu-checkbox, .hamburger-icon {
+    display: none;
+}
+
+/* إعدادات الهاتف (قائمة جانبية احترافية) */
+/* إخفاء زر القائمة فـ الحاسوب */
+.menu-checkbox, .hamburger-icon {
+    display: none;
+}
+
+/* إعدادات الهاتف (قائمة جانبية) */
+
+/* --- تصميم واجهة الترحيب والأزرار --- */
+.home-hero {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 75vh;
+    text-align: center;
+    padding-top: -50px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -150px;
+}
+
+
+.hero-logo-large {
+    width: 450px; 
+    height: auto;
+    margin-bottom: -200px;
+}
+
+
+.auth-buttons {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.auth-buttons a {
+    min-width: 120px; 
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+.auth-buttons .btn-primary {
+    background-color: #f39c12; 
+    color: #ffffff;
+}
+
+.auth-buttons .btn-primary:hover {
+    background-color: #d68910;
+    transform: translateY(-2px);
+}
+
+/* لون زر Sign up */
+.auth-buttons .btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.auth-buttons .btn-secondary:hover {
+    background-color: #ffffff;
+    color: #1352a0; /* اللون الأزرق */
+    transform: translateY(-2px);
+}
+
+
+
+@media (max-width: 768px) {
+    .main-header {
+        position: relative !important;
+        padding: 10px 15px !important;
+    }
+
+    .main-header .container {
+        display: flex !important;
+        flex-direction: row-reverse !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        padding: 0 !important;
+    }
+
+    .logo {
+        display: flex !important;
+        flex-direction: row-reverse !important;
+        align-items: center !important;
+        gap: 10px !important;
+        width: auto !important;
+    }
+
+    .logo img {
+        width: 55px !important;
+        margin: 0 !important;
+    }
+
+    .logo h1 {
+        font-size: 16px !important;
+        margin: 0 !important;
+    }
+
+    .hamburger-icon {
+        display: block;
+        font-size: 28px;
+        color: #333;
+        cursor: pointer;
+        z-index: 1002;
+    }
+
+    /* تصميم القائمة الجانبية المخبأة */
+    .navbar ul {
+        position: fixed !important;
+        top: 0 !important;
+        right: -250px !important; /* مخفية ف اليمين */
+        width: 250px !important;
+        height: 100vh !important;
+        background-color: #ffffff !important;
+        box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 30px !important;
+        transition: right 0.4s ease !important;
+        z-index: 1001 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        list-style: none !important;
+    }
+
+    .navbar ul li a {
+        font-size: 18px !important;
+        font-weight: 700 !important;
+        color: #333 !important;
+        padding: 10px 20px !important;
+        display: block !important;
+        text-decoration: none !important;
+    }
+
+    /* إظهار القائمة ملي كتبرك على الزر */
+    #menu-toggle:checked ~ .navbar ul {
+        right: 0 !important;
+    }
+
+    body {
+        overflow-x: hidden !important;
+    }
+}
+
+/* --- إصلاح الفراغ الأبيض ف الجنب لجميع الشاشات --- */
+html, body {
+    overflow-x: hidden !important;
+    width: 100% !important;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+
+@media (max-width: 768px) {
+    
+    .hero-text {
+        text-align: center !important;
+        padding: 0 25px !important; 
+        width: 100% !important;
+    }
+
+    .hero-text h2, .hero-text p {
+        text-align: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+   } 
+    .hero-content {
+        margin-top: 0 !important; 
+        padding-top: 20px !important;
+   }
+
+    .hero-logo-large {
+        width: 280px!important;
+        min-width: 250px;
+        max-width: 90%;
+        height: auto !important; 
+        margin-bottom: 5px !important;
+        display: block !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    } 
+    }
+
+
+    /* --- تنسيق صفحة التسجيل بالقوة --- */
+body.signup-page {
+    background-color:rgba(19, 82, 160, 0.726) !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 20px !important;
+    flex-direction: column !important;
+}
+
+.signup-page .auth-container {
+    background: orange !important;
+    padding: 40px !important;
+    border-radius: 15px !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2) !important;
+    width: 100% !important;
+    max-width: 400px !important;
+}
+
+.signup-page .auth-form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;
+}
+
+.signup-page h2 {
+    color: black !important;
+    text-align: center !important;
+    margin-bottom: 20px !important;
+    background: none !important;
+    padding: 0% !important;
+}
+
+.signup-page input {
+    padding: 18px !important;
+    border: 5px solid rgba(19, 82, 160, 0.726) !important;
+    border-radius: 8px !important;
+    width: 60% !important;
+    box-sizing: border-box !important; /* باش العرض يجي مقاد */
+}
+
+.signup-page .btn-primary {
+    background-color: orange !important;
+    color:black !important;
+    padding: 14px !important;
+    border-radius: 8px !important;
+    border: none !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+}
+
+.signup-page .back-link {
+    display: block !important;
+    text-align: center !important;
+    margin-top: 15px !important;
+    color: #666 !important;
+    text-decoration: none !important;
+}
+
+/* =========================================
+   تعديلات خاصة بالهاتف (Responsive Design)
+   ========================================= */
+
+@media (max-width: 768px) {
+    
+    .signup-page .auth-form {
+        width: 90% !important; 
+        padding: 20px !important; 
+        margin-top: 30px !important;
+    }
+
+    
+    .signup-page input {
+        width: 100% !important; 
+        box-sizing: border-box !important; 
+    }
+
+    
+    .signup-page h2 {
+        font-size: 22px !important; 
+    }
+    
+
+    .signup-page .btn-primary {
+        width: 100% !important;
+    }
+}
+
+
+.tabs-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background: #f8f9fa;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+    background: #e9ecef;
+}
+
+.tab-btn.active {
+    background: #ff9800;
+    color: white;
+}
+
+.form-content {
+    display: none !important;
+}
+
+.form-content.active {
+    display: flex !important;
+    flex-direction: column;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.user-status {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+#user-name {
+    color: white;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-left: 10px;
+}
+
+.logout-btn {
+    color: #ff4d4d !important;
+    text-decoration: none;
+    font-size: 0.8em;
+    border: 1px solid #ff4d4d;
+    padding: 2px 8px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.login-link {
+    color: white;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; 
+    font-size: 1em;
+}
+
+.btn-primary {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #e68a00;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-eye {
+    position: absolute;
+    left: 10px; 
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 1.2em;
+    color: #666;
+}
+
+#login-email, #pass-input {
+    width: 100% !important;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    display: block;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+    display: block;
+}
+
+.toggle-eye {
+    position: absolute;
+    left: 10px; 
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;
+}
+
+
+.auth-container label {
+    display: block;
+    text-align: right;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+
+.form-input {
+    width: 100% !important;
+    padding: 10px !important;
+    margin-bottom: 15px !important;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box !important;
+    display: block !important;
+    font-size: 15px;
+}
+
+
+#signup-form {
+    width: 100% !important;
+    padding: 0 15px; 
+    box-sizing: border-box;
+}
+
+
+.auth-container .form-input {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* هاد القوس كيعني: هاد الكود خدام غير فالتليفونات (أقل من 768px) */
+/* --- إعدادات الهاتف (Responsive) --- */
+@media screen and (max-width: 768px) {
+    /* 1. الحاوية الكبيرة - سنترة تامة */
+    .home-hero {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important; /* سنترة وسط الشاشة */
+        align-items: center !important;
+        min-height: 100vh !important;
+        padding: 40px 20px !important;
+        margin: 0 !important;
+        text-align: center !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 2. إظهار الهامبرغر وتخبئة المنيو العادية */
+    .hamburger-icon {
+        display: block !important; /* إظهار أيقونة المنيو */
+        position: absolute !important;
+        top: 20px !important;
+        right: 20px !important;
+        z-index: 1000 !important;
+        cursor: pointer !important;
+    }
+
+    .navbar {
+        display: none !important; /* تخبئة المنيو الطويلة */
+    }
+
+    /* فاش تفتح المنيو (active) */
+    .navbar.active {
+        display: flex !important;
+        position: absolute !important;
+        top: 60px !important;
+        left: 0 !important;
+        width: 100% !important;
+        background: rgba(255, 255, 255, 0.95) !important;
+        flex-direction: column !important;
+        padding: 20px !important;
+        z-index: 999 !important;
+    }
+
+    @media screen and (max-width: 768px) {
+    .hero-logo-large {
+        position: relative !important;
+        top: 90px !important; /* زيد ف هاد الرقم باش يهبط اللوغو كتر */
+        margin-bottom: 0 !important; /* باش يحافظ على مسافة بينو وبين العنوان */
+    }
+}
+
+    .hero-content h1 {
+        font-size: 1.8rem !important;
+        margin: 10px 0 !important;
+    }
+
+    /* 4. بوطونات SIGN UP و LOG IN */
+    .auth-buttons {
+        display: flex !important;
+        flex-direction: column !important; /* بوطون فوق بوطون للهاتف */
+        gap: 15px !important;
+        width: 100% !important;
+        max-width: 280px !important;
+        margin-top: 20px !important;
+    }
+
+    @media screen and (max-width: 768px) {
+    .auth-buttons {
+        margin-bottom: 300px !important; /* هادي هي اللي كطلعهم لفوق بعيد على الفوتر */
+        gap: 10px !important; /* المسافة بيناتهم بجوج */
+    }
+}
+    }
+
+    /* 5. الفوتر - ديما لتحت */
+    @media screen and (max-width: 768px) {
+    .main-footer {
+        position: relative !important;
+        margin-top: auto !important; /* هادي هي اللي كتدفعو للقاع */
+        padding: 20px 0 !important;
+        width: 100% !important;
+        text-align: center !important;
+        clear: both !important;
+        z-index: 10 !important;
+    }
+}
+}
+
+/* لضمان عدم ظهور الهامبرغر في الحاسوب */
+@media screen and (min-width: 769px) {
+    .hamburger-icon {
+        display: none !important;
+    }
+}

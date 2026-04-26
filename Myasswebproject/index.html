@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جمعية جسور - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+    <header class="main-header">
+   <header class="main-header">
+    <div class="container">
+        
+        <div class="logo" style="display: flex; align-items: center;">
+            <img src="logo.png" alt="لوغو الجمعية" class="logo-img">
+            <h1>جمعية <span>جسور</span></h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="hamburger-icon">&#9776;</label>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="activities.html">أنشطتنا</a></li>
+                <li><a href="#">الجمعية</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+            <div id="user-info" style="display: none; float: left; padding: 10px;">
+                <span id="user-name" style="font-weight: bold; color: white"></span>
+<a href="http://127.0.0.1:5000/logout" style="margin-right: 10px; color: white; background-color: #ff9800; padding: 5px 12px; border-radius: 5px; text-decoration: none; font-size: 0.8em; font-weight: bold;">تسجيل الخروج</a>            </div>
+            <div id="auth-links" style="float: left; padding: 10px;">
+<a href="login.html" style="background-color: #ff9800; color: white; padding: 6px 15px; border-radius: 5px; text-decoration: none; font-size: 0.85em; font-weight: bold; display: inline-block;">تسجيل الدخول</a>            </div>
+        
+        </nav>
+
+    </div>
+</header>
+
+    </div> </header>
+    <main class="home-hero">
+        <div class="hero-content">
+            <img src="logo.png" alt="لوغو الجمعية الكبير" class="hero-logo-large">
+            <h1>مرحباً بكم في جمعية <span>جسور</span></h1>
+        <p>نعمل معاً لبناء مستقبل أفضل. انضم إلينا اليوم وكن جزءاً من التغيير!</p>
+<div class="hero-buttons auth-buttons">
+    <a href="login.html" class="btn-primary">Log in</a>
+    <a href="signup.html" class="btn-secondary">Sign up</a>
+        </div>
+    </main>
+<footer class="main-footer"></footer>
+    <p>جميع الحقوق محفوظة &copy;2026 جمعية جسور</p>
+    <div class="social-links">
+    <span>Facebook</span>
+    <span>Instagram</span>
+    <span>Youtube</span>
+</div>
+<script>
+    
+    fetch('http://127.0.0.1:5000/get_user', { credentials: 'include' })
+        .then(response => response.json())
+        .then(data => {
+            console.log(data); 
+            if (data.logged_in) {
+                document.getElementById('user-info').style.display = 'block';
+                document.getElementById('auth-links').style.display = 'none';
+                document.getElementById('user-name').innerText = "مرحباً، " + data.user_name;
+            }
+        })
+        .catch(err => console.error("خطأ فـ التحميل:", err));
+</script>
+
+<script>
+    // هاد الكود كيخلي المنيو تخدم فاش تبرك على الهامبرغر
+    document.addEventListener('DOMContentLoaded', function() {
+        const btn = document.querySelector('.hamburger-icon');
+        const nav = document.querySelector('.navbar');
+
+        if (btn && nav) {
+            btn.onclick = function() {
+                nav.classList.toggle('active');
+            };
+        }
+    });
+</script>
+
+
+</body>
+</html>
